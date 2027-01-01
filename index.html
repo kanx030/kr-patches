@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한글패치 보관소</title>
+<link rel="stylesheet" href="style.css?v=01011948">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1 id="site-title"></h1>
+    <p id="site-intro" class="intro"></p>
+    <nav>
+      <a href="#patches">패치 목록</a>
+      <a href="#wip" id="nav-wip" hidden>작업 중</a>
+      <a href="#games" id="nav-games" hidden>자작 게임</a>
+      <a href="#feedback">오류 제보</a>
+      <a href="#guide">적용 방법</a>
+      <a href="#support" id="nav-support" class="nav-cta">☕ 후원하기</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="about" aria-label="만드는 방식">
+    <ul class="pillars">
+      <li>
+        <span class="ico" aria-hidden="true">✍️</span>
+        <strong>정식 발매판처럼</strong>
+        <span>대사만 옮기고 끝내지 않습니다. 메뉴, 그림 속 글자, 로고, 동영상 자막까지 원본의 색과 배치에 맞춰 다시 만듭니다.</span>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true">🎙️</span>
+        <strong>음성까지 우리말로</strong>
+        <span>할 수 있는 작품은 대사를 한국어 음성으로 새로 녹음하고, 모든 음성에 한글 자막을 붙입니다.</span>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true">🔍</span>
+        <strong>일본어·영어 0개가 목표</strong>
+        <span>남은 외국어가 없을 때까지 화면을 하나씩 확인하고, 실제 게임기와 에뮬레이터에서 돌려 봅니다.</span>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true">🤝</span>
+        <strong>AI로 만들고, 손으로 다듬습니다</strong>
+        <span>번역과 분석에 AI를 쓰지만 그대로 내놓지 않습니다. 말투, 용어, 줄 나눔, 글자 위치까지 게임 화면에서 하나씩 보고 손으로 고칩니다.</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="patches">
+    <div class="sec-head">
+      <h2>패치 목록</h2>
+      <input id="q" type="search" placeholder="게임 이름·기종으로 찾기" aria-label="목록에서 찾기">
+    </div>
+    <div id="list" class="list"></div>
+    <p id="empty" class="muted" hidden>찾는 패치가 없습니다.</p>
+  </section>
+
+  <section id="wip" hidden>
+    <h2>지금 만들고 있는 것</h2>
+    <div id="wip-list" class="list"></div>
+  </section>
+
+  <section id="games" hidden>
+    <h2>자작 게임</h2>
+    <div id="game-list" class="list"></div>
+  </section>
+
+  <section id="feedback">
+    <div class="fb">
+      <div>
+        <h2>오류를 알려 주시면 바로 고칩니다</h2>
+        <p>깨진 글자, 어색한 번역, 멈춤, 남아 있는 일본어. 작은 것이라도 좋습니다.
+           알려 주신 내용은 확인하는 대로 고쳐서 새 판으로 올립니다.</p>
+        <p class="fb-ask">써 보신 느낌과 의견도 꼭 들려주세요. 다음 패치가 그만큼 좋아집니다.</p>
+      </div>
+      <div class="fb-ways">
+        <p class="fb-ways-t">편한 곳으로 보내 주세요</p>
+        <a id="fb-mail" class="btn primary" href="#" hidden></a>
+        <ul>
+          <li>💬 패치를 받으신 <strong>카페 글의 댓글</strong></li>
+          <li>🐞 패치 카드의 <strong>오류·오역 알리기</strong> (GitHub)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted">어느 장면인지 적어 주시고, 화면 사진이 있으면 함께 보내 주시면 더 빨리 고칠 수 있습니다.</p>
+  </section>
+
+  <section id="guide">
+    <h2>적용 방법</h2>
+    <ol class="steps">
+      <li>원본 게임은 직접 가진 것을 씁니다. 이 사이트는 게임 파일을 올리지 않습니다.</li>
+      <li>패치 파일을 내려받아, 각 패치에 적힌 순서대로 원본에 적용합니다.</li>
+      <li>적용이 안 되면 원본의 판본(지역·버전)이 패치와 맞는지 먼저 확인합니다.</li>
+    </ol>
+  </section>
+
+  <section id="support">
+    <h2>후원</h2>
+    <div id="support-home"><div id="support-box" class="card" hidden>
+      <p class="sup-lead">후원은 다음 패치로 돌아옵니다</p>
+      <p class="sup-sub">정식 발매판 같은 한글화, 음성까지 우리말로. 그 작업에 그대로 쓰입니다.</p>
+      <ul class="uses">
+        <li><span class="ico" aria-hidden="true">🎮</span><span><strong>원본 게임 구입</strong><br>다음에 한글화할 게임을 삽니다</span></li>
+        <li><span class="ico" aria-hidden="true">🎙️</span><span><strong>한국어 음성 녹음</strong><br>대사를 우리말 음성으로 담습니다</span></li>
+        <li><span class="ico" aria-hidden="true">🕹️</span><span><strong>실기 확인 장비</strong><br>진짜 게임기에서 돌아가는지 봅니다</span></li>
+        <li><span class="ico" aria-hidden="true">🛠️</span><span><strong>번역·도구 제작</strong><br>번역하고 패치 도구를 만듭니다</span></li>
+      </ul>
+      <p class="sup-ask">☕ 커피 한 잔 값이면 큰 힘이 됩니다</p>
+      <div id="tiers" class="tiers" role="group" aria-label="후원 금액"></div>
+      <p class="sup-free">패치는 지금처럼 누구나 무료로 받을 수 있습니다.</p>
+      <p id="pay-hint" class="muted">금액을 누르면 토스 송금으로 이어집니다. 휴대폰에서는 토스 앱이 열리고, 컴퓨터에서는 휴대폰으로 찍을 QR 코드가 나옵니다.</p>
+      <div id="pay-go" class="pay-go" hidden>
+        <a id="pay-link" class="btn primary" href="#"></a>
+        <p class="muted">토스 앱이 열리지 않으면 아래 계좌번호로 보내 주세요.</p>
+      </div>
+      <div id="pay-qr" class="pay-qr" hidden>
+        <div id="qr-img" class="qr-img" role="img" aria-label="토스 송금으로 이어지는 QR 코드"></div>
+        <p><strong id="qr-amount"></strong><br>휴대폰 카메라로 찍으면 토스 앱 송금 화면으로 이어집니다. 앱이 바로 열리지 않으면 열린 화면의 "토스 앱으로 보내기"를 눌러 주세요.</p>
+      </div>
+      <details id="acct-more">
+        <summary>다른 은행 앱으로 보내기 (계좌번호 보기)</summary>
+        <dl class="acct">
+          <dt>은행</dt><dd id="acct-bank"></dd>
+          <dt>계좌번호</dt><dd><span id="acct-no"></span> <button id="acct-copy" type="button" class="btn small">복사</button></dd>
+          <dt>예금주</dt><dd id="acct-holder"></dd>
+          <dt>금액</dt><dd id="acct-amount">자유</dd>
+        </dl>
+        <p class="muted">입금은 자동으로 확인되지 않습니다.</p>
+      </details>
+    </div>
+    </div>
+    <p id="support-none" class="muted" hidden>후원 창구는 준비 중입니다.</p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>이 사이트의 패치는 비공식 팬 제작물이며, 각 게임의 권리는 원 권리자에게 있습니다.</p>
+  <p id="foot-contact"></p>
+</footer>
+
+<button id="fab" type="button" class="fab" hidden>☕ 후원하기</button>
+
+<dialog id="pay-dialog" aria-labelledby="pay-title">
+  <div class="dlg-head">
+    <h2 id="pay-title">후원하기</h2>
+    <button id="pay-close" type="button" class="btn small" aria-label="닫기">닫기</button>
+  </div>
+  <div id="pay-slot"></div>
+</dialog>
+
+<div id="toast" class="toast" role="status" hidden>
+  <p>받아 주셔서 고맙습니다. 패치가 마음에 드시면 커피 한 잔으로 다음 작업을 도와주세요.</p>
+  <div class="btns">
+    <button id="toast-go" type="button" class="btn primary">☕ 후원하기</button>
+    <button id="toast-x" type="button" class="btn">괜찮아요</button>
+  </div>
+</div>
+
+<script src="qrcode.js?v=01011948"></script>
+<script src="patches.js?v=01011948"></script>
+<script src="app.js?v=01011948"></script>
+</body>
+</html>

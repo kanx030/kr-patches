@@ -22,7 +22,7 @@ window.SITE = {
   }
 };
 
-// status: "배포 중" | "준비 중" | "작업 중"
+// status: "배포 중" | "준비 중" | "공개 예정" | "작업 중"
 // video: 소개 영상 주소(있으면 대표 그림을 눌러 영상으로 감). en/ja 안에 적으면 그 언어판에서는 그 영상으로 감.
 // gallery: 그림 여러 장(대표 그림 아래 작은 그림 줄, 누르면 바뀜).
 // image: 대표 그림(img 폴더, 비우면 그림 없이 나옴).
@@ -130,14 +130,14 @@ window.PATCHES = [
 window.WIP = [
   {
     title: "월하의 야상곡 얼티메이트 절망의 하모니 포팅",
-    en: {"video": "https://www.youtube.com/watch?v=RsBdMw4jYJw", "title": "SOTN Ultimate: Harmony of Despair port", "summary": "The PS1 mod rebuilt to run directly on Windows and Android, with no emulator. 16:9 widescreen, high-resolution art, real-time 3D cutscenes, new areas and extra bosses. On-screen text can be switched between English and Korean. Version 1.0 is in the works; there is no download yet.", "platform": "Windows · Android"},
-    ja: {"video": "https://www.youtube.com/watch?v=SNMy7RUMWXU", "title": "月下の夜想曲 Ultimate Harmony of Despair 移植版", "summary": "PS1改造版を、エミュレーターなしでWindowsとAndroidで直接動くように移植しています。16:9ワイド画面、高解像度グラフィック、リアルタイム3Dカットシーン、新エリアと追加ボスを収録。画面の文字は英語と韓国語から選べます（日本語の文字表示はありません）。1.0を準備中で、まだ配布していません。", "platform": "Windows · Android"},
+    en: {"video": "https://www.youtube.com/watch?v=RsBdMw4jYJw", "title": "SOTN Ultimate: Harmony of Despair port", "summary": "The PS1 mod rebuilt to run directly on Windows and Android, with no emulator. 16:9 widescreen, high-resolution art, real-time 3D cutscenes, new areas and extra bosses. On-screen text can be switched between English and Korean. Version 1.0 is coming soon and will be available here; there is no download yet.", "platform": "Windows · Android"},
+    ja: {"video": "https://www.youtube.com/watch?v=SNMy7RUMWXU", "title": "月下の夜想曲 Ultimate Harmony of Despair 移植版", "summary": "PS1改造版を、エミュレーターなしでWindowsとAndroidで直接動くように移植しています。16:9ワイド画面、高解像度グラフィック、リアルタイム3Dカットシーン、新エリアと追加ボスを収録。画面の文字は英語と韓国語から選べます（日本語の文字表示はありません）。1.0を近日公開予定です。準備ができ次第、このページで配布します。", "platform": "Windows · Android"},
     image: "img/sotn-pc.jpg",
     platform: "윈도우 · 안드로이드",
     version: "",
     date: "",
-    status: "작업 중",
-    summary: "PS1 개조판 절망의 하모니를 에뮬레이터 없이 윈도우 PC와 안드로이드에서 바로 실행되게 옮기는 작업. 16:9 와이드 화면, 고해상도 그림, 실시간 3D 컷신, 새 구역과 추가 보스를 넣고, 대사 전체를 한국어 음성으로 녹음했습니다. 1.0 준비 중.",
+    status: "공개 예정",
+    summary: "PS1 개조판 절망의 하모니를 에뮬레이터 없이 윈도우 PC와 안드로이드에서 바로 실행되게 옮긴 포팅판. 16:9 와이드 화면, 고해상도 그림, 실시간 3D 컷신, 새 구역과 추가 보스를 넣었습니다. 음성은 일본어와 영어 중에 고를 수 있고 한글 자막이 나옵니다. 1.0 공개 예정이며, 준비되면 이곳에서 받을 수 있습니다.",
     needs: "",
     howto: [],
     video: "https://www.youtube.com/watch?v=MxQmj_UAddQ",

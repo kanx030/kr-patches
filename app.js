@@ -193,7 +193,7 @@
     }
     var head = el("div", "card-head");
     head.appendChild(el("h3", null, title));
-    var st = el("span", "tag st-" + ({ "배포 중": "ok", "준비 중": "soon", "작업 중": "wip" }[p.status] || "wip"), T(p.status || ""));
+    var st = el("span", "tag st-" + ({ "배포 중": "ok", "준비 중": "soon", "공개 예정": "soon", "작업 중": "wip" }[p.status] || "wip"), T(p.status || ""));
     head.appendChild(st);
     c.appendChild(head);
 

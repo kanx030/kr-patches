@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>カンスの韓国語パッチ保管所</title>
+<meta name="description" content="『戦国BASARA HDコレクション』『戦国BASARA 真田幸村伝』『月下の夜想曲 Ultimate』『蒼穹紅蓮隊 黄武出撃』の韓国語化パッチを無料で配布しています。制作中の移植版も紹介しています。">
+<link rel="canonical" href="https://kanx030.github.io/kr-patches/ja/">
+<link rel="alternate" hreflang="ko" href="https://kanx030.github.io/kr-patches/">
+<link rel="alternate" hreflang="en" href="https://kanx030.github.io/kr-patches/en/">
+<link rel="alternate" hreflang="ja" href="https://kanx030.github.io/kr-patches/ja/">
+<link rel="alternate" hreflang="x-default" href="https://kanx030.github.io/kr-patches/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="カンスの韓国語パッチ保管所">
+<meta property="og:description" content="『戦国BASARA HDコレクション』『戦国BASARA 真田幸村伝』『月下の夜想曲 Ultimate』『蒼穹紅蓮隊 黄武出撃』の韓国語化パッチを無料で配布しています。制作中の移植版も紹介しています。">
+<meta property="og:url" content="https://kanx030.github.io/kr-patches/ja/">
+<meta property="og:image" content="https://kanx030.github.io/kr-patches/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css?v=01012200">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="langs" role="navigation" aria-label="言語"><a href="../" lang="ko" hreflang="ko">한국어</a><a href="../en/" lang="en" hreflang="en">English</a><a href="./" lang="ja" hreflang="ja" aria-current="true">日本語</a></div>
+    <h1 id="site-title"></h1>
+    <p id="site-intro" class="intro"></p>
+    <nav>
+      <a href="#patches">パッチ一覧</a>
+      <a href="#wip" id="nav-wip" hidden>制作中</a>
+      <a href="#games" id="nav-games" hidden>自作ゲーム</a>
+      <a href="#feedback">不具合報告</a>
+      <a href="#guide">適用方法</a>
+      <a href="#support" id="nav-support" class="nav-cta">☕ 支援する</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="about" aria-label="制作方針">
+    <ul class="pillars">
+      <li>
+        <span class="ico" aria-hidden="true">✍️</span>
+        <strong>公式版のように</strong>
+        <span>セリフだけでは終わりません。メニュー、画像内の文字、ロゴ、ムービーの字幕まで、原作の色と配置に合わせて韓国語で作り直します。</span>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true">🎙️</span>
+        <strong>音声も韓国語で</strong>
+        <span>可能な作品ではセリフを韓国語音声で新しく収録し、すべての音声に韓国語字幕を付けます。</span>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true">🔍</span>
+        <strong>未翻訳ゼロが目標</strong>
+        <span>未翻訳の文字がなくなるまで画面を一つずつ確認し、実機とエミュレーターで動かして確かめます。</span>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true">🤝</span>
+        <strong>AIで作り、手で仕上げる</strong>
+        <span>翻訳と解析にAIを使いますが、そのまま公開することはありません。口調、用語、改行、文字の位置までゲーム画面で一つずつ確かめ、手で直します。</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="patches">
+    <div class="sec-head">
+      <h2>パッチ一覧</h2>
+      <p class="muted lang-note">ゲームを韓国語に翻訳するパッチです。</p>
+      <input id="q" type="search" placeholder="ゲーム名・機種で検索" aria-label="一覧から検索">
+    </div>
+    <div id="list" class="list"></div>
+    <p id="empty" class="muted" hidden>該当するパッチがありません。</p>
+  </section>
+
+  <section id="wip" hidden>
+    <h2>制作中</h2>
+    <div id="wip-list" class="list"></div>
+  </section>
+
+  <section id="games" hidden>
+    <h2>自作ゲーム</h2>
+    <div id="game-list" class="list"></div>
+  </section>
+
+  <section id="feedback">
+    <div class="fb">
+      <div>
+        <h2>不具合はできるだけ早く反映します</h2>
+        <p>文字化け、不自然な翻訳、フリーズ、残っている日本語など、小さなことでもかまいません。
+           ご報告は確認でき次第修正し、新しい版を公開します。</p>
+        <p class="fb-ask">使ってみた感想やご意見もぜひお聞かせください。次のパッチの改善につながります。</p>
+      </div>
+      <div class="fb-ways">
+        <p class="fb-ways-t">ご都合のよい方法でどうぞ</p>
+        <a id="fb-mail" class="btn primary" href="#" hidden></a>
+        <ul>
+          <li>💬 パッチを入手した<strong>投稿へのコメント</strong></li>
+          <li>🐞 各パッチの<strong>不具合・誤訳を報告</strong> (GitHub)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted">どの場面かを書き、画面写真があれば一緒に送っていただけると早く直せます。</p>
+  </section>
+
+  <section id="guide">
+    <h2>適用方法</h2>
+    <ol class="steps">
+      <li>ゲーム本体はご自身でお持ちのものを使ってください。このサイトではゲームのファイルを配布していません。</li>
+      <li>パッチをダウンロードし、それぞれの手順に沿って原本に適用します。</li>
+      <li>適用できないときは、原本の地域とバージョンがパッチと合っているかを先に確認してください。</li>
+    </ol>
+  </section>
+
+  <section id="support">
+    <h2>支援</h2>
+    <div id="support-home"><div id="support-all">
+    <div id="ov-box" class="card ov" hidden>
+      <p class="sup-lead">この活動を支援する</p>
+      <p class="sup-sub">韓国国外からの支援用の窓口です。原作ゲームの購入、音声収録、実機の確認機材、ツール制作に使います。</p>
+      <p class="btns"><a id="ov-link" class="btn primary" href="#" target="_blank" rel="noopener" hidden></a></p>
+      <p id="ov-soon" class="muted">海外からの支援窓口は準備中です。</p>
+    </div>
+    <div id="support-box" class="card" hidden>
+      <p class="sup-lead">韓国国内から：Toss・銀行振込</p>
+      <p class="sup-sub">韓国の銀行口座またはTossアプリが必要です。</p>
+      <ul class="uses">
+        <li><span class="ico" aria-hidden="true">🎮</span><span><strong>原作ゲームの購入</strong><br>次に翻訳するゲームを買います</span></li>
+        <li><span class="ico" aria-hidden="true">🎙️</span><span><strong>韓国語音声の収録</strong><br>セリフを韓国語で収録します</span></li>
+        <li><span class="ico" aria-hidden="true">🕹️</span><span><strong>実機の確認機材</strong><br>実際のゲーム機で動作を確かめます</span></li>
+        <li><span class="ico" aria-hidden="true">🛠️</span><span><strong>翻訳・ツール制作</strong><br>翻訳し、パッチツールを作ります</span></li>
+      </ul>
+      <p class="sup-ask">☕ コーヒー一杯分でも大きな力になります</p>
+      <div id="tiers" class="tiers" role="group" aria-label="金額"></div>
+      <p class="sup-free">パッチはこれからも誰でも無料で使えます。</p>
+      <p id="pay-hint" class="muted">金額を押すとTossの送金に進みます。スマートフォンではアプリが開き、パソコンではQRコードが表示されます。</p>
+      <div id="pay-go" class="pay-go" hidden>
+        <a id="pay-link" class="btn primary" href="#"></a>
+        <p class="muted">Tossアプリが開かない場合は、下の口座番号をご利用ください。</p>
+      </div>
+      <div id="pay-qr" class="pay-qr" hidden>
+        <div id="qr-img" class="qr-img" role="img" aria-label="Toss送金のQRコード"></div>
+        <p><strong id="qr-amount"></strong><br>スマートフォンのカメラで読み取るとTossの送金画面が開きます。開かない場合は、表示されたページのTossボタンを押してください。</p>
+      </div>
+      <details id="acct-more">
+        <summary>韓国の銀行から送金（口座番号を表示）</summary>
+        <dl class="acct">
+          <dt>銀行</dt><dd id="acct-bank"></dd>
+          <dt>口座番号</dt><dd><span id="acct-no"></span> <button id="acct-copy" type="button" class="btn small">コピー</button></dd>
+          <dt>名義</dt><dd id="acct-holder"></dd>
+          <dt>金額</dt><dd id="acct-amount">自由</dd>
+        </dl>
+        <p class="muted">入金は自動では確認されません。</p>
+      </details>
+    </div>
+    </div></div>
+    <p id="support-none" class="muted" hidden>支援窓口は準備中です。</p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>このサイトのパッチは非公式のファン制作物です。各ゲームの権利は原権利者に帰属します。</p>
+  <p id="foot-contact"></p>
+</footer>
+
+<button id="fab" type="button" class="fab" hidden>☕ 支援する</button>
+
+<dialog id="pay-dialog" aria-labelledby="pay-title">
+  <div class="dlg-head">
+    <h2 id="pay-title">支援する</h2>
+    <button id="pay-close" type="button" class="btn small" aria-label="閉じる">閉じる</button>
+  </div>
+  <div id="pay-slot"></div>
+</dialog>
+
+<div id="toast" class="toast" role="status" hidden>
+  <p>ダウンロードありがとうございます。気に入っていただけたら、コーヒー一杯分のご支援が次の制作の力になります。</p>
+  <div class="btns">
+    <button id="toast-go" type="button" class="btn primary">☕ 支援する</button>
+    <button id="toast-x" type="button" class="btn">閉じる</button>
+  </div>
+</div>
+
+<script src="../qrcode.js?v=01012200"></script>
+<script src="../i18n.js?v=01012200"></script>
+<script src="../patches.js?v=01012200"></script>
+<script src="../app.js?v=01012200"></script>
+</body>
+</html>

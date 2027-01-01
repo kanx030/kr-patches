@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kans's Korean Patch Archive</title>
+<meta name="description" content="Free Korean-language fan patches for Sengoku BASARA HD Collection, Sengoku BASARA: Sanada Yukimura-Den, Castlevania: SOTN Ultimate and Soukyugurentai, plus fan ports in progress.">
+<link rel="canonical" href="https://kanx030.github.io/kr-patches/en/">
+<link rel="alternate" hreflang="ko" href="https://kanx030.github.io/kr-patches/">
+<link rel="alternate" hreflang="en" href="https://kanx030.github.io/kr-patches/en/">
+<link rel="alternate" hreflang="ja" href="https://kanx030.github.io/kr-patches/ja/">
+<link rel="alternate" hreflang="x-default" href="https://kanx030.github.io/kr-patches/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kans's Korean Patch Archive">
+<meta property="og:description" content="Free Korean-language fan patches for Sengoku BASARA HD Collection, Sengoku BASARA: Sanada Yukimura-Den, Castlevania: SOTN Ultimate and Soukyugurentai, plus fan ports in progress.">
+<meta property="og:url" content="https://kanx030.github.io/kr-patches/en/">
+<meta property="og:image" content="https://kanx030.github.io/kr-patches/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css?v=01012200">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="langs" role="navigation" aria-label="Language"><a href="../" lang="ko" hreflang="ko">한국어</a><a href="./" lang="en" hreflang="en" aria-current="true">English</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a></div>
+    <h1 id="site-title"></h1>
+    <p id="site-intro" class="intro"></p>
+    <nav>
+      <a href="#patches">Patches</a>
+      <a href="#wip" id="nav-wip" hidden>In progress</a>
+      <a href="#games" id="nav-games" hidden>My game</a>
+      <a href="#feedback">Report a bug</a>
+      <a href="#guide">How to apply</a>
+      <a href="#support" id="nav-support" class="nav-cta">☕ Support</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="about" aria-label="How they are made">
+    <ul class="pillars">
+      <li>
+        <span class="ico" aria-hidden="true">✍️</span>
+        <strong>Like an official release</strong>
+        <span>Dialogue is only the start. Menus, text inside artwork, logos and video subtitles are all remade in Korean to match the original colors and layout.</span>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true">🎙️</span>
+        <strong>Korean voices too</strong>
+        <span>Where possible, the dialogue is newly voiced in Korean, and every voice line gets Korean subtitles.</span>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true">🔍</span>
+        <strong>No untranslated text left</strong>
+        <span>Every screen is checked until nothing is left untranslated, then tested on real consoles and emulators.</span>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true">🤝</span>
+        <strong>Made with AI, finished by hand</strong>
+        <span>AI helps with translation and analysis, but its output is not released as is. Tone, terms, line breaks and text placement are checked in the game and corrected by hand.</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="patches">
+    <div class="sec-head">
+      <h2>Patches</h2>
+      <p class="muted lang-note">These patches translate the games into Korean. They do not add English text.</p>
+      <input id="q" type="search" placeholder="Search by game or platform" aria-label="Search the list">
+    </div>
+    <div id="list" class="list"></div>
+    <p id="empty" class="muted" hidden>No matching patches.</p>
+  </section>
+
+  <section id="wip" hidden>
+    <h2>In progress</h2>
+    <div id="wip-list" class="list"></div>
+  </section>
+
+  <section id="games" hidden>
+    <h2>My own game</h2>
+    <div id="game-list" class="list"></div>
+  </section>
+
+  <section id="feedback">
+    <div class="fb">
+      <div>
+        <h2>Found a bug? I'll fix it as quickly as I can</h2>
+        <p>Broken text, awkward translation, freezes, leftover Japanese: nothing is too small.
+           Once I confirm a report, I fix it and release a new version.</p>
+        <p class="fb-ask">Your impressions and ideas are welcome too. They make the next patch better.</p>
+      </div>
+      <div class="fb-ways">
+        <p class="fb-ways-t">Use whichever is easiest</p>
+        <a id="fb-mail" class="btn primary" href="#" hidden></a>
+        <ul>
+          <li>💬 A <strong>comment</strong> on the post where you found the patch</li>
+          <li>🐞 <strong>Report a bug</strong> on the patch card (GitHub)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted">Tell me which scene it was and attach a screenshot if you can. That makes it faster to fix.</p>
+  </section>
+
+  <section id="guide">
+    <h2>How to apply</h2>
+    <ol class="steps">
+      <li>Use your own copy of the original game. This site does not host game files.</li>
+      <li>Download the patch and apply it to the original, following the steps given for each patch.</li>
+      <li>If it fails, first check that the region and version of your copy match the patch.</li>
+    </ol>
+  </section>
+
+  <section id="support">
+    <h2>Support</h2>
+    <div id="support-home"><div id="support-all">
+    <div id="ov-box" class="card ov" hidden>
+      <p class="sup-lead">Support this work</p>
+      <p class="sup-sub">For supporters outside Korea. Contributions go toward buying original games, voice recording, test hardware and tools.</p>
+      <p class="btns"><a id="ov-link" class="btn primary" href="#" target="_blank" rel="noopener" hidden></a></p>
+      <p id="ov-soon" class="muted">International support is being set up. Thank you for your patience.</p>
+    </div>
+    <div id="support-box" class="card" hidden>
+      <p class="sup-lead">From Korea: Toss or bank transfer</p>
+      <p class="sup-sub">This option needs a Korean bank account or the Toss app.</p>
+      <ul class="uses">
+        <li><span class="ico" aria-hidden="true">🎮</span><span><strong>Original games</strong><br>Buying the next game to translate</span></li>
+        <li><span class="ico" aria-hidden="true">🎙️</span><span><strong>Korean voice recording</strong><br>Recording the dialogue in Korean</span></li>
+        <li><span class="ico" aria-hidden="true">🕹️</span><span><strong>Test hardware</strong><br>Checking it on real consoles</span></li>
+        <li><span class="ico" aria-hidden="true">🛠️</span><span><strong>Translation and tools</strong><br>Translating and building patch tools</span></li>
+      </ul>
+      <p class="sup-ask">☕ The price of a coffee is a great help</p>
+      <div id="tiers" class="tiers" role="group" aria-label="Amount"></div>
+      <p class="sup-free">The patches stay free for everyone.</p>
+      <p id="pay-hint" class="muted">Choosing an amount starts a Toss transfer: the app opens on a phone, and a QR code appears on a computer.</p>
+      <div id="pay-go" class="pay-go" hidden>
+        <a id="pay-link" class="btn primary" href="#"></a>
+        <p class="muted">If the Toss app does not open, use the account number below.</p>
+      </div>
+      <div id="pay-qr" class="pay-qr" hidden>
+        <div id="qr-img" class="qr-img" role="img" aria-label="QR code for a Toss transfer"></div>
+        <p><strong id="qr-amount"></strong><br>Scan it with your phone camera to open the Toss transfer screen. If the app does not open, press the Toss button on the page that appears.</p>
+      </div>
+      <details id="acct-more">
+        <summary>Korean bank transfer (show account number)</summary>
+        <dl class="acct">
+          <dt>Bank</dt><dd id="acct-bank"></dd>
+          <dt>Account</dt><dd><span id="acct-no"></span> <button id="acct-copy" type="button" class="btn small">Copy</button></dd>
+          <dt>Holder</dt><dd id="acct-holder"></dd>
+          <dt>Amount</dt><dd id="acct-amount">Any</dd>
+        </dl>
+        <p class="muted">Transfers are not confirmed automatically.</p>
+      </details>
+    </div>
+    </div></div>
+    <p id="support-none" class="muted" hidden>Support options are being set up.</p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>The patches on this site are unofficial fan works. All rights to the games belong to their respective owners.</p>
+  <p id="foot-contact"></p>
+</footer>
+
+<button id="fab" type="button" class="fab" hidden>☕ Support</button>
+
+<dialog id="pay-dialog" aria-labelledby="pay-title">
+  <div class="dlg-head">
+    <h2 id="pay-title">Support</h2>
+    <button id="pay-close" type="button" class="btn small" aria-label="Close">Close</button>
+  </div>
+  <div id="pay-slot"></div>
+</dialog>
+
+<div id="toast" class="toast" role="status" hidden>
+  <p>Thank you for downloading. If you like the patch, a coffee helps the next one along.</p>
+  <div class="btns">
+    <button id="toast-go" type="button" class="btn primary">☕ Support</button>
+    <button id="toast-x" type="button" class="btn">No thanks</button>
+  </div>
+</div>
+
+<script src="../qrcode.js?v=01012200"></script>
+<script src="../i18n.js?v=01012200"></script>
+<script src="../patches.js?v=01012200"></script>
+<script src="../app.js?v=01012200"></script>
+</body>
+</html>

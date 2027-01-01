@@ -1,5 +1,13 @@
 (function () {
   var S = window.SITE || {}, P = window.PATCHES || [];
+  // 언어: index.html(ko) · en/ · ja/ 의 <html lang>. 화면 글은 i18n.js, 항목 글은 patches.js 의 en/ja.
+  var LANG = document.documentElement.lang || "ko", BASE = LANG === "ko" ? "" : "../";
+  var D = (window.I18N || {})[LANG] || {};
+  function T(k, v) { // 한국어 글이 열쇠. 번역이 없으면 한국어 그대로. {0} 자리에 v
+    var t = D[k] || k;
+    return v == null ? t : t.replace("{0}", v);
+  }
+  function L(p, k) { return (p[LANG] && p[LANG][k]) || p[k]; }
   var $ = function (id) { return document.getElementById(id); };
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -13,16 +21,16 @@
     return a;
   }
 
-  document.title = S.title || document.title;
-  $("site-title").textContent = S.title || "";
-  $("site-intro").textContent = S.intro || "";
+  if (LANG === "ko") document.title = S.title || document.title;
+  $("site-title").textContent = L(S, "title") || "";
+  $("site-intro").textContent = L(S, "intro") || "";
 
   var sup = S.support || {};
   var has = !!sup.account;
   $("support-box").hidden = !has;
   $("support-none").hidden = has;
   if (has) {
-    $("acct-bank").textContent = sup.bank || "";
+    $("acct-bank").textContent = T(sup.bank || "");
     $("acct-no").textContent = sup.account;
     $("acct-holder").textContent = sup.holder || "";
     var won = function (n) { return "₩" + Number(n).toLocaleString("ko-KR"); };
@@ -36,19 +44,19 @@
     function pick(t, b, go) {
       buttons.forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
       $("pay-go").hidden = true; $("pay-qr").hidden = true;
-      $("acct-amount").textContent = t ? won(t.amount) : "자유";
+      $("acct-amount").textContent = t ? won(t.amount) : T("자유");
       if (!t) return;
       b.setAttribute("aria-pressed", "true");
       if (mobile) {
         $("pay-link").href = tossUrl(t.amount);
-        $("pay-link").textContent = "토스 앱으로 " + won(t.amount) + " 보내기";
+        $("pay-link").textContent = T("토스 앱으로 {0} 보내기", won(t.amount));
         $("pay-go").hidden = false;
         if (go) location.href = tossUrl(t.amount);
       } else {
         var url = location.origin + location.pathname + "?pay=" + t.amount + "#support";
         var q = qrcode(0, "M"); q.addData(url); q.make();
         $("qr-img").innerHTML = q.createSvgTag({ cellSize: 4, margin: 4, scalable: true });
-        $("qr-amount").textContent = won(t.amount) + " 보내기";
+        $("qr-amount").textContent = T("{0} 보내기", won(t.amount));
         $("pay-qr").hidden = false;
       }
     }
@@ -56,7 +64,7 @@
       var b = el("button", "tier");
       b.type = "button";
       b.setAttribute("aria-pressed", "false");
-      b.appendChild(el("span", "tier-name", t.name));
+      b.appendChild(el("span", "tier-name", T(t.name)));
       b.appendChild(el("span", "tier-amt", won(t.amount)));
       b.addEventListener("click", function () {
         var on = b.getAttribute("aria-pressed") === "true";
@@ -75,7 +83,7 @@
       pick(t, buttons[i], mobile && first);
     });
     $("acct-copy").addEventListener("click", function () {
-      var btn = this, done = function () { btn.textContent = "복사됨"; setTimeout(function () { btn.textContent = "복사"; }, 1500); };
+      var btn = this, done = function () { btn.textContent = T("복사됨"); setTimeout(function () { btn.textContent = T("복사"); }, 1500); };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(sup.account).then(done, function () {});
       } else {
@@ -86,9 +94,19 @@
     });
   }
 
+  // 해외 후원 창구(토스와 따로). patches.js 의 support.overseas.url 을 적으면 나온다.
+  var ov = sup.overseas || {};
+  if (ov.url) {
+    $("ov-link").href = ov.url;
+    $("ov-link").textContent = T("{0} 에서 후원하기", ov.name);
+    $("ov-link").hidden = false;
+    $("ov-soon").hidden = true;
+  }
+  $("ov-box").hidden = LANG === "ko" && !ov.url;
+
   // 떠 있는 후원 단추와 후원 창
   if (has) {
-    var dlg = $("pay-dialog"), box = $("support-box");
+    var dlg = $("pay-dialog"), box = $("support-all");
     var openPay = function (e) {
       if (e) e.preventDefault();
       $("toast").hidden = true;
@@ -121,28 +139,29 @@
   var shown = mail.replace(/^(.{2})[^@]*(@.*)$/, "$1***$2");
   if (mail) {
     var fm = $("fb-mail");
-    fm.textContent = "✉️ 이메일로 보내기 (" + shown + ")";
+    fm.textContent = T("✉️ 이메일로 보내기 ({0})", shown);
     fm.hidden = false;
     fm.addEventListener("click", function (e) {
       e.preventDefault();
-      location.href = "mailto:" + mail + "?subject=" + encodeURIComponent("[한글패치 제보] ");
+      location.href = "mailto:" + mail + "?subject=" + encodeURIComponent(T("[한글패치 제보] "));
     });
   }
   var fc = [];
-  if (S.author) fc.push("만든 이: " + S.author);
-  if (mail) fc.push("연락: " + shown);
+  if (S.author) fc.push(T("만든 이: {0}", S.author));
+  if (mail) fc.push(T("연락: {0}", shown));
   $("foot-contact").textContent = fc.join(" · ");
 
   function card(p) {
+    var title = L(p, "title");
     var c = el("article", "card");
     if (p.image) {
       c.className = "card has-img";
       var fig = el("div", "thumb");
       var im = el("img");
-      im.src = p.image; im.alt = p.title + " 화면"; im.loading = "lazy";
+      im.src = BASE + p.image; im.alt = T("{0} 화면", title); im.loading = "lazy";
       if (p.video) {
         var va = link("", p.video, "thumb-link");
-        va.setAttribute("aria-label", p.title + " 소개 영상 보기");
+        va.setAttribute("aria-label", T("{0} 소개 영상 보기", title));
         va.appendChild(im);
         va.appendChild(el("span", "play", "▶"));
         fig.appendChild(va);
@@ -155,12 +174,12 @@
         p.gallery.forEach(function (g, i) {
           var tb = el("button", "strip-b");
           tb.type = "button";
-          tb.setAttribute("aria-label", p.title + " 화면 " + (i + 1));
+          tb.setAttribute("aria-label", T("{0} 화면", title) + " " + (i + 1));
           tb.setAttribute("aria-pressed", i === 0 ? "true" : "false");
-          var ti = el("img"); ti.src = g; ti.alt = ""; ti.loading = "lazy";
+          var ti = el("img"); ti.src = BASE + g; ti.alt = ""; ti.loading = "lazy";
           tb.appendChild(ti);
           tb.addEventListener("click", function () {
-            im.src = g;
+            im.src = BASE + g;
             Array.prototype.forEach.call(strip.children, function (x) { x.setAttribute("aria-pressed", "false"); });
             tb.setAttribute("aria-pressed", "true");
           });
@@ -173,30 +192,30 @@
       var outer = c; c = body; c._outer = outer;
     }
     var head = el("div", "card-head");
-    head.appendChild(el("h3", null, p.title));
-    var st = el("span", "tag st-" + ({ "배포 중": "ok", "준비 중": "soon", "작업 중": "wip" }[p.status] || "wip"), p.status || "");
+    head.appendChild(el("h3", null, title));
+    var st = el("span", "tag st-" + ({ "배포 중": "ok", "준비 중": "soon", "작업 중": "wip" }[p.status] || "wip"), T(p.status || ""));
     head.appendChild(st);
     c.appendChild(head);
 
-    var meta = [p.platform, p.version && "버전 " + p.version, p.date].filter(Boolean).join(" · ");
+    var meta = [L(p, "platform"), p.version && T("버전 {0}", L(p, "version")), p.date].filter(Boolean).join(" · ");
     if (meta) c.appendChild(el("p", "meta", meta));
-    if (p.summary) c.appendChild(el("p", null, p.summary));
-    if (p.needs) c.appendChild(el("p", "needs", "필요한 것: " + p.needs));
+    if (p.summary) c.appendChild(el("p", null, L(p, "summary")));
+    if (p.needs) c.appendChild(el("p", "needs", T("필요한 것: {0}", L(p, "needs"))));
 
     var files = (p.files || []).filter(function (f) { return f.url; });
     if (files.length) {
       var b = el("div", "btns");
-      files.forEach(function (f) { b.appendChild(link(f.name, f.url, f.plain ? "btn" : "btn primary")); });
+      files.forEach(function (f) { b.appendChild(link(T(f.name), f.url, f.plain ? "btn" : "btn primary")); });
       c.appendChild(b);
     }
     if (p.report) {
       var rp = el("p", "report");
-      rp.appendChild(link("🐞 오류·오역 알리기", p.report, "report-link"));
+      rp.appendChild(link(T("🐞 오류·오역 알리기"), p.report, "report-link"));
       c.appendChild(rp);
     }
     if ((p.howto || []).length || (p.notes || []).length) {
       var d = el("details");
-      d.appendChild(el("summary", null, "적용 순서와 참고"));
+      d.appendChild(el("summary", null, T("적용 순서와 참고")));
       if ((p.howto || []).length) {
         var ol = el("ol");
         p.howto.forEach(function (h) { ol.appendChild(el("li", null, h)); });
@@ -213,7 +232,7 @@
     list.textContent = "";
     var n = 0;
     items.forEach(function (p) {
-      var hay = [p.title, p.platform, p.summary].join(" ").toLowerCase();
+      var hay = [p.title, p.platform, p.summary, L(p, "title"), L(p, "platform"), L(p, "summary")].join(" ").toLowerCase();
       if (q && hay.indexOf(q) < 0) return;
       list.appendChild(card(p)); n++;
     });
@@ -229,6 +248,13 @@
     var W = window.WIP || [];
     $("wip").hidden = fill($("wip-list"), W, q) === 0;
     $("nav-wip").hidden = W.length === 0;
+  }
+  // 한국어판에 다른 언어 브라우저로 온 사람에게 한 줄로 알려 준다(저절로 옮기지는 않는다).
+  var nl = (navigator.language || "ko").slice(0, 2), hint = $("lang-hint");
+  if (hint && nl !== "ko") {
+    var ja = nl === "ja", ha = el("a", null, ja ? "日本語で見る" : "View this site in English");
+    ha.href = ja ? "ja/" : "en/"; ha.lang = ja ? "ja" : "en";
+    hint.appendChild(ha); hint.hidden = false;
   }
   $("q").addEventListener("input", draw);
   draw();

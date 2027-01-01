@@ -31,3 +31,8 @@
 ```js
 btoa("새주소").split("").reverse().join("")
 ```
+
+## 영어·일본어판
+- `en/index.html`, `ja/index.html` 은 `python tools/make_lang.py` 가 만든다. `index.html` 의 글을 고치면 그 안의 표도 고치고 다시 돌린다(빠진 글이 있으면 멈춤).
+- 항목 글은 `patches.js` 각 항목의 `en`, `ja`. 없으면 한국어로 나온다. 단추·상태 글은 `i18n.js`.
+- 해외 후원 창구: `patches.js` 의 `support.overseas.url`. 토스 후원과 따로 나온다.

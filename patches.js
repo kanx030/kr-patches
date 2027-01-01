@@ -2,6 +2,8 @@
 window.SITE = {
   title: "칸스의 한글패치 보관소",          // 사이트 이름
   intro: "정식 발매판이라 해도 믿을 만큼, 작은 부분까지 한글로 옮깁니다.",
+  en: {"title": "Kans's Korean Patch Archive", "intro": "Korean fan translations, down to the smallest detail, and fan ports in progress."},
+  ja: {"title": "カンスの韓国語パッチ保管所", "intro": "公式版と見間違えるほど、細部まで韓国語にします。"},
   author: "",                        // 제작자 이름(비우면 표시 안 함)
   contact: "",                       // 쓰지 않음(주소가 그대로 드러남)
   contactCode: "=02bj5iclZXYuBEeuF2a",   // 제보 이메일을 가려 적은 것. 만드는 법은 README
@@ -14,7 +16,9 @@ window.SITE = {
       { name: "커피 한 잔", amount: 2000 },
       { name: "커피 다섯 잔", amount: 10000 },
       { name: "든든한 한 끼", amount: 30000 }
-    ]
+    ],
+    // 해외 후원 창구(토스와 따로). url 을 적으면 단추가 나오고, 비우면 영어·일본어판에 "준비 중"으로 나온다.
+    overseas: { name: "Ko-fi", url: "" }
   }
 };
 
@@ -27,6 +31,8 @@ window.SITE = {
 window.PATCHES = [
   {
     title: "전국BASARA HD 컬렉션 한글 패치",
+    en: {"title": "Sengoku BASARA HD Collection: Korean patch", "summary": "Dialogue, menus, artwork text and voice subtitles in Korean for all three games: Sengoku BASARA, 2 and 2 Heroes. Builds for RPCS3 or a real PS3.", "needs": "Japanese PS3 release (BLJM-60488)"},
+    ja: {"title": "戦国BASARA HDコレクション 韓国語パッチ", "summary": "『戦国BASARA』『2』『2 英雄外伝』の3作のセリフ、メニュー、画像内の文字、音声字幕を韓国語にしました。RPCS3用とPS3実機用を選べます。", "needs": "PS3 日本版 (BLJM-60488)"},
     image: "img/basara-hd.jpg",
     platform: "PS3",
     version: "v1.1",
@@ -44,6 +50,8 @@ window.PATCHES = [
   },
   {
     title: "전국BASARA 사나다 유키무라전 한글 패치",
+    en: {"title": "Sengoku BASARA: Sanada Yukimura-Den: Korean patch", "summary": "Dialogue, menus, artwork text, videos and cutscene voice subtitles in Korean.", "needs": "Japanese PS3 release (BLJM-61332)"},
+    ja: {"title": "戦国BASARA 真田幸村伝 韓国語パッチ", "summary": "セリフ、メニュー、画像内の文字、ムービー、カットシーンの音声字幕まで韓国語にしました。", "needs": "PS3 日本版 (BLJM-61332)"},
     image: "img/sanada.jpg",
     platform: "PS3",
     version: "v1.2",
@@ -61,6 +69,8 @@ window.PATCHES = [
   },
   {
     title: "월하의 야상곡 얼티메이트 개조판 절망의 하모니",
+    en: {"title": "SOTN Ultimate mod: Harmony of Despair (Korean)", "summary": "A Korean-language mod that adds five hero slots from Harmony of Despair and 55 bosses from across the series to SOTN Ultimate. Emulator only (8 MB RAM required).", "needs": "SOTN Ultimate v1.5, or the base Korean version (v2.0 to v2.3)"},
+    ja: {"title": "月下の夜想曲 Ultimate 改造版 Harmony of Despair（韓国語）", "summary": "Ultimate韓国語版に『Harmony of Despair』の英雄5枠とシリーズのボス55体を加えた改造版です。エミュレーター専用（8MB RAM必須）。", "needs": "SOTN Ultimate v1.5 または韓国語基本版 (v2.0～v2.3)"},
     image: "img/sotn-hod.jpg",
     platform: "PS1",
     version: "v1.0.2",
@@ -78,6 +88,8 @@ window.PATCHES = [
   },
   {
     title: "악마성 드라큘라 X 월하의 야상곡 얼티메이트 한글 패치",
+    en: {"title": "Castlevania: SOTN Ultimate: Korean patch", "summary": "Korean dialogue, menus, items, area names and on-screen artwork for the fan mod SOTN Ultimate v1.5, with a separate script matched to each voice setting."},
+    ja: {"title": "悪魔城ドラキュラX 月下の夜想曲 Ultimate 韓国語パッチ", "summary": "ファン改造版 SOTN Ultimate v1.5 のセリフ、メニュー、アイテム、地名、画面内の文字を韓国語にしました。音声設定ごとに台本を合わせています。"},
     image: "img/sotn-ult.jpg",
     platform: "PS1",
     version: "v2.3",
@@ -95,6 +107,8 @@ window.PATCHES = [
   },
   {
     title: "창궁홍련대 황무출격 한글 패치",
+    en: {"title": "Soukyugurentai: Oubushutsugeki: Korean patch", "summary": "All text in menus, newspapers and videos in Korean, with radio chatter and video dialogue newly voiced in Korean. Every voice line has Korean subtitles.", "needs": "Japanese PS1 release (SLPS-01172)"},
+    ja: {"title": "蒼穹紅蓮隊 黄武出撃 韓国語パッチ", "summary": "メニュー、新聞、ムービー内の文字をすべて韓国語にし、無線とムービーの音声を韓国語で新しく収録しました。すべての音声に韓国語字幕が付きます。", "needs": "PS1 日本版 (SLPS-01172)"},
     image: "img/soukyuu.jpg",
     platform: "PS1",
     version: "v1.0",
@@ -116,6 +130,8 @@ window.PATCHES = [
 window.WIP = [
   {
     title: "월하의 야상곡 얼티메이트 절망의 하모니 포팅",
+    en: {"title": "SOTN Ultimate: Harmony of Despair port", "summary": "The PS1 mod rebuilt to run directly on Windows and Android, with no emulator. 16:9 widescreen, high-resolution art, real-time 3D cutscenes, new areas and extra bosses. On-screen text can be switched between English and Korean. Version 1.0 is in the works; there is no download yet.", "platform": "Windows · Android"},
+    ja: {"title": "月下の夜想曲 Ultimate Harmony of Despair 移植版", "summary": "PS1改造版を、エミュレーターなしでWindowsとAndroidで直接動くように移植しています。16:9ワイド画面、高解像度グラフィック、リアルタイム3Dカットシーン、新エリアと追加ボスを収録。画面の文字は英語と韓国語から選べます（日本語の文字表示はありません）。1.0を準備中で、まだ配布していません。", "platform": "Windows · Android"},
     image: "img/sotn-pc.jpg",
     platform: "윈도우 · 안드로이드",
     version: "",
@@ -130,6 +146,8 @@ window.WIP = [
   },
   {
     title: "파이널 판타지 VI HD-2D",
+    en: {"title": "Final Fantasy VI HD-2D", "summary": "A fan project that rebuilds the towns, dungeons, world map and battle stages in 3D for an HD-2D look. You can turn the camera and walk in eight directions. A full Korean dub is in production, and several more additions are planned. In the works for Windows and Android.", "platform": "Windows · Android"},
+    ja: {"title": "ファイナルファンタジーVI HD-2D", "summary": "町、ダンジョン、ワールドマップ、バトルの舞台を立体で作り直し、HD-2D風にするファン制作です。カメラを回せて、8方向に歩けます。韓国語フルボイスを制作中で、ほかにもさまざまな追加要素を計画しています。WindowsとAndroid向けに制作しています。", "platform": "Windows · Android"},
     image: "img/ff6/01.jpg",
     gallery: ["img/ff6/01.jpg", "img/ff6/02.jpg", "img/ff6/03.jpg", "img/ff6/04.jpg", "img/ff6/05.jpg"],
     platform: "윈도우 · 안드로이드",
@@ -148,6 +166,8 @@ window.WIP = [
 window.GAMES = [
   {
     title: "일루전 포스 (ILLUSION FORCE)",
+    en: {"title": "ILLUSION FORCE", "summary": "An original shoot 'em up that moves between horizontal and vertical scrolling. 15 languages, Korean voices.", "platform": "Windows · Android", "version": "Beta 1.0.9"},
+    ja: {"title": "ILLUSION FORCE", "summary": "横スクロールと縦スクロールを行き来するオリジナルシューティングゲーム。15言語対応、韓国語音声。", "platform": "Windows · Android", "version": "ベータ 1.0.9"},
     image: "img/illusion.jpg",
     platform: "윈도우 · 안드로이드",
     version: "베타 1.0.9",

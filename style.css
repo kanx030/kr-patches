@@ -179,3 +179,14 @@ dialog .muted { margin: 0 0 12px; }
 .strip-b:hover { opacity: 1; }
 .strip-b[aria-pressed=true] { border-color: var(--accent); opacity: 1; }
 .strip-b:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+
+.langs { display: flex; gap: 14px; justify-content: flex-end; margin: -24px 0 14px; font-size: 14px; }
+.langs a { color: var(--sub); text-decoration: none; }
+.langs a:hover { color: var(--accent); }
+.langs a[aria-current] { color: var(--ink); font-weight: 700; }
+.lang-hint { margin: -28px 0 34px; padding: 8px 14px; border: 1px solid var(--accent); border-radius: 8px; background: var(--card); }
+.lang-hint a { color: var(--accent); font-weight: 700; }
+.ov { margin-bottom: 14px; }
+html[lang=en] body { word-break: normal; }
+html[lang=ja] body { word-break: normal; font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic UI", "Meiryo", system-ui, sans-serif; }
+.lang-note { flex-basis: 100%; order: 3; margin: 0; }

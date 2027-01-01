@@ -160,7 +160,7 @@
       var im = el("img");
       im.src = BASE + p.image; im.alt = T("{0} 화면", title); im.loading = "lazy";
       if (p.video) {
-        var va = link("", p.video, "thumb-link");
+        var va = link("", L(p, "video"), "thumb-link");
         va.setAttribute("aria-label", T("{0} 소개 영상 보기", title));
         va.appendChild(im);
         va.appendChild(el("span", "play", "▶"));
@@ -205,7 +205,7 @@
     var files = (p.files || []).filter(function (f) { return f.url; });
     if (files.length) {
       var b = el("div", "btns");
-      files.forEach(function (f) { b.appendChild(link(T(f.name), f.url, f.plain ? "btn" : "btn primary")); });
+      files.forEach(function (f) { b.appendChild(link(T(f.name), f.url === p.video ? L(p, "video") : f.url, f.plain ? "btn" : "btn primary")); });
       c.appendChild(b);
     }
     if (p.report) {

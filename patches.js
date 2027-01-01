@@ -23,7 +23,7 @@ window.SITE = {
 };
 
 // status: "배포 중" | "준비 중" | "작업 중"
-// video: 소개 영상 주소(있으면 대표 그림을 눌러 영상으로 감).
+// video: 소개 영상 주소(있으면 대표 그림을 눌러 영상으로 감). en/ja 안에 적으면 그 언어판에서는 그 영상으로 감.
 // gallery: 그림 여러 장(대표 그림 아래 작은 그림 줄, 누르면 바뀜).
 // image: 대표 그림(img 폴더, 비우면 그림 없이 나옴).
 // report: 오류 제보 주소(비우면 링크가 안 나옴).
@@ -130,8 +130,8 @@ window.PATCHES = [
 window.WIP = [
   {
     title: "월하의 야상곡 얼티메이트 절망의 하모니 포팅",
-    en: {"title": "SOTN Ultimate: Harmony of Despair port", "summary": "The PS1 mod rebuilt to run directly on Windows and Android, with no emulator. 16:9 widescreen, high-resolution art, real-time 3D cutscenes, new areas and extra bosses. On-screen text can be switched between English and Korean. Version 1.0 is in the works; there is no download yet.", "platform": "Windows · Android"},
-    ja: {"title": "月下の夜想曲 Ultimate Harmony of Despair 移植版", "summary": "PS1改造版を、エミュレーターなしでWindowsとAndroidで直接動くように移植しています。16:9ワイド画面、高解像度グラフィック、リアルタイム3Dカットシーン、新エリアと追加ボスを収録。画面の文字は英語と韓国語から選べます（日本語の文字表示はありません）。1.0を準備中で、まだ配布していません。", "platform": "Windows · Android"},
+    en: {"video": "https://www.youtube.com/watch?v=0F84DoYZIbQ", "title": "SOTN Ultimate: Harmony of Despair port", "summary": "The PS1 mod rebuilt to run directly on Windows and Android, with no emulator. 16:9 widescreen, high-resolution art, real-time 3D cutscenes, new areas and extra bosses. On-screen text can be switched between English and Korean. Version 1.0 is in the works; there is no download yet.", "platform": "Windows · Android"},
+    ja: {"video": "https://www.youtube.com/watch?v=og5PUwJNkJQ", "title": "月下の夜想曲 Ultimate Harmony of Despair 移植版", "summary": "PS1改造版を、エミュレーターなしでWindowsとAndroidで直接動くように移植しています。16:9ワイド画面、高解像度グラフィック、リアルタイム3Dカットシーン、新エリアと追加ボスを収録。画面の文字は英語と韓国語から選べます（日本語の文字表示はありません）。1.0を準備中で、まだ配布していません。", "platform": "Windows · Android"},
     image: "img/sotn-pc.jpg",
     platform: "윈도우 · 안드로이드",
     version: "",
@@ -157,7 +157,8 @@ window.WIP = [
     summary: "파이널 판타지 VI의 마을·던전·월드맵·전투 무대를 입체로 다시 세워 HD-2D 풍으로 바꾸는 작업입니다. 카메라를 돌려 볼 수 있고 여덟 방향으로 걸을 수 있습니다. 원작에 없던 한국어 풀더빙을 목표로 제작 중이며, 그 밖에도 여러 추가 요소를 계획하고 있습니다. 윈도우 PC와 안드로이드용으로 만들고 있습니다.",
     needs: "",
     howto: [],
-    files: [],
+    video: "https://kanx030.github.io/kr-patches/video/ff6-hd2d.mp4",
+    files: [{ name: "▶ 소개 영상 보기", url: "https://kanx030.github.io/kr-patches/video/ff6-hd2d.mp4" }],
     notes: []
   }
 ];

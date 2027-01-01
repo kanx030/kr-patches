@@ -150,6 +150,24 @@
         fig.appendChild(im);
       }
       c.appendChild(fig);
+      if ((p.gallery || []).length > 1) {
+        var strip = el("div", "strip");
+        p.gallery.forEach(function (g, i) {
+          var tb = el("button", "strip-b");
+          tb.type = "button";
+          tb.setAttribute("aria-label", p.title + " 화면 " + (i + 1));
+          tb.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+          var ti = el("img"); ti.src = g; ti.alt = ""; ti.loading = "lazy";
+          tb.appendChild(ti);
+          tb.addEventListener("click", function () {
+            im.src = g;
+            Array.prototype.forEach.call(strip.children, function (x) { x.setAttribute("aria-pressed", "false"); });
+            tb.setAttribute("aria-pressed", "true");
+          });
+          strip.appendChild(tb);
+        });
+        c.appendChild(strip);
+      }
       var body = el("div", "card-body");
       c.appendChild(body);
       var outer = c; c = body; c._outer = outer;

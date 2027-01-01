@@ -172,3 +172,10 @@ dialog .muted { margin: 0 0 12px; }
 .thumb-link:hover .play { background: var(--accent); }
 .thumb-link:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 .thumb-link .play { left: auto; top: auto; right: 12px; bottom: 12px; transform: none; width: 46px; height: 46px; font-size: 18px; }
+
+.strip { display: flex; gap: 4px; padding: 4px; background: #000; }
+.strip-b { flex: 1; padding: 0; border: 2px solid transparent; border-radius: 4px; background: none; cursor: pointer; overflow: hidden; opacity: .6; }
+.strip-b img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.strip-b:hover { opacity: 1; }
+.strip-b[aria-pressed=true] { border-color: var(--accent); opacity: 1; }
+.strip-b:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }

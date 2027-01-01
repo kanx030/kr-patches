@@ -20,6 +20,7 @@ window.SITE = {
 
 // status: "배포 중" | "준비 중" | "작업 중"
 // video: 소개 영상 주소(있으면 대표 그림을 눌러 영상으로 감).
+// gallery: 그림 여러 장(대표 그림 아래 작은 그림 줄, 누르면 바뀜).
 // image: 대표 그림(img 폴더, 비우면 그림 없이 나옴).
 // report: 오류 제보 주소(비우면 링크가 안 나옴).
 // files: 단추. url 이 비면 나오지 않습니다. plain: true 는 테두리만 있는 단추.
@@ -114,13 +115,13 @@ window.PATCHES = [
 // 지금 만들고 있는 것. 짜임은 위와 같습니다(내려받기 단추 없이 소개만).
 window.WIP = [
   {
-    title: "월하의 야상곡 얼티메이트 절망의 하모니 PC판",
+    title: "월하의 야상곡 얼티메이트 절망의 하모니 포팅",
     image: "img/sotn-pc.jpg",
     platform: "윈도우 · 안드로이드",
     version: "",
     date: "",
     status: "작업 중",
-    summary: "에뮬레이터 없이 윈도우 PC와 안드로이드에서 바로 실행되는 판. 16:9 와이드 화면, 고해상도 그림, 실시간 3D 컷신, 새 구역과 추가 보스, 사역마 한국어 음성을 넣고 있습니다. 1.0 준비 중.",
+    summary: "PS1 개조판 절망의 하모니를 에뮬레이터 없이 윈도우 PC와 안드로이드에서 바로 실행되게 옮기는 작업. 16:9 와이드 화면, 고해상도 그림, 실시간 3D 컷신, 새 구역과 추가 보스, 사역마 한국어 음성을 넣고 있습니다. 1.0 준비 중.",
     needs: "",
     howto: [],
     video: "https://www.youtube.com/watch?v=MxQmj_UAddQ",
@@ -129,12 +130,13 @@ window.WIP = [
   },
   {
     title: "파이널 판타지 VI HD-2D",
-    image: "img/ff6-hd2d.jpg",
+    image: "img/ff6/01.jpg",
+    gallery: ["img/ff6/01.jpg", "img/ff6/02.jpg", "img/ff6/03.jpg", "img/ff6/04.jpg", "img/ff6/05.jpg"],
     platform: "윈도우 · 안드로이드",
     version: "",
     date: "",
     status: "작업 중",
-    summary: "파이널 판타지 VI의 배경을 입체로 다시 세워 HD-2D 풍으로 바꾸는 작업. 윈도우 PC와 안드로이드용으로 만들고 있습니다. 대사 전체를 한국어 음성으로 녹음하고 있습니다.",
+    summary: "파이널 판타지 VI의 마을·던전·월드맵·전투 무대를 입체로 다시 세워 HD-2D 풍으로 바꾸는 작업입니다. 카메라를 돌려 볼 수 있고 여덟 방향으로 걸을 수 있습니다. 대사 전체를 한국어 음성으로 녹음하고 있습니다. 윈도우 PC와 안드로이드용으로 만들고 있습니다.",
     needs: "",
     howto: [],
     files: [],

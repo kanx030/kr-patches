@@ -130,8 +130,8 @@ window.PATCHES = [
 window.WIP = [
   {
     title: "월하의 야상곡 얼티메이트 절망의 하모니 포팅",
-    en: {"video": "https://www.youtube.com/watch?v=0F84DoYZIbQ", "title": "SOTN Ultimate: Harmony of Despair port", "summary": "The PS1 mod rebuilt to run directly on Windows and Android, with no emulator. 16:9 widescreen, high-resolution art, real-time 3D cutscenes, new areas and extra bosses. On-screen text can be switched between English and Korean. Version 1.0 is in the works; there is no download yet.", "platform": "Windows · Android"},
-    ja: {"video": "https://www.youtube.com/watch?v=og5PUwJNkJQ", "title": "月下の夜想曲 Ultimate Harmony of Despair 移植版", "summary": "PS1改造版を、エミュレーターなしでWindowsとAndroidで直接動くように移植しています。16:9ワイド画面、高解像度グラフィック、リアルタイム3Dカットシーン、新エリアと追加ボスを収録。画面の文字は英語と韓国語から選べます（日本語の文字表示はありません）。1.0を準備中で、まだ配布していません。", "platform": "Windows · Android"},
+    en: {"title": "SOTN Ultimate: Harmony of Despair port", "summary": "The PS1 mod rebuilt to run directly on Windows and Android, with no emulator. 16:9 widescreen, high-resolution art, real-time 3D cutscenes, new areas and extra bosses. On-screen text can be switched between English and Korean. Version 1.0 is in the works; there is no download yet.", "platform": "Windows · Android"},
+    ja: {"title": "月下の夜想曲 Ultimate Harmony of Despair 移植版", "summary": "PS1改造版を、エミュレーターなしでWindowsとAndroidで直接動くように移植しています。16:9ワイド画面、高解像度グラフィック、リアルタイム3Dカットシーン、新エリアと追加ボスを収録。画面の文字は英語と韓国語から選べます（日本語の文字表示はありません）。1.0を準備中で、まだ配布していません。", "platform": "Windows · Android"},
     image: "img/sotn-pc.jpg",
     platform: "윈도우 · 안드로이드",
     version: "",

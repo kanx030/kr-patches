@@ -1,9 +1,9 @@
 // 이 파일만 고치면 사이트 내용이 바뀝니다.
 window.SITE = {
-  title: "칸스의 한글패치 보관소",          // 사이트 이름
+  title: "칸스의 패치 보관소",          // 사이트 이름
   intro: "정식 발매판이라 해도 믿을 만큼, 작은 부분까지 한글로 옮깁니다.",
-  en: {"title": "Kans's Korean Patch Archive", "intro": "Korean fan translations, down to the smallest detail, and fan ports in progress."},
-  ja: {"title": "カンスの韓国語パッチ保管所", "intro": "公式版と見間違えるほど、細部まで韓国語にします。"},
+  en: {"title": "Kans's Patch Archive", "intro": "Korean fan translations, down to the smallest detail, and fan ports in progress."},
+  ja: {"title": "カンスのパッチ保管所", "intro": "公式版と見間違えるほど、細部まで韓国語にします。"},
   author: "",                        // 제작자 이름(비우면 표시 안 함)
   contact: "",                       // 쓰지 않음(주소가 그대로 드러남)
   contactCode: "=02bj5iclZXYuBEeuF2a",   // 제보 이메일을 가려 적은 것. 만드는 법은 README

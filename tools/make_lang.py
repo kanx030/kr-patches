@@ -6,8 +6,8 @@ U = "https://kanx030.github.io/kr-patches/"
 DESC = re.search(r'name="description" content="([^"]+)"', io.open(R + "/index.html", encoding="utf-8").read())[1]
 T = [  # 한국어, 영어, 일본어
 (DESC, "Free Korean-language fan patches for Sengoku BASARA HD Collection, Sengoku BASARA: Sanada Yukimura-Den, Castlevania: SOTN Ultimate and Soukyugurentai, plus fan ports in progress.", "『戦国BASARA HDコレクション』『戦国BASARA 真田幸村伝』『月下の夜想曲 Ultimate』『蒼穹紅蓮隊 黄武出撃』の韓国語化パッチを無料で配布しています。制作中の移植版も紹介しています。"),
-("<title>칸스의 한글패치 보관소</title>", "<title>Kans's Korean Patch Archive</title>", "<title>カンスの韓国語パッチ保管所</title>"),
-('og:title" content="칸스의 한글패치 보관소"', 'og:title" content="Kans\'s Korean Patch Archive"', 'og:title" content="カンスの韓国語パッチ保管所"'),
+("<title>칸스의 패치 보관소</title>", "<title>Kans's Patch Archive</title>", "<title>カンスのパッチ保管所</title>"),
+('og:title" content="칸스의 패치 보관소"', 'og:title" content="Kans\'s Patch Archive"', 'og:title" content="カンスのパッチ保管所"'),
 ('aria-label="언어"', 'aria-label="Language"', 'aria-label="言語"'),
 ('<a href="#patches">패치 목록</a>', '<a href="#patches">Patches</a>', '<a href="#patches">パッチ一覧</a>'),
 ("hidden>작업 중</a>", "hidden>In progress</a>", "hidden>制作中</a>"),

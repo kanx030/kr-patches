@@ -19,6 +19,7 @@ window.SITE = {
 };
 
 // status: "배포 중" | "준비 중" | "작업 중"
+// video: 소개 영상 주소(있으면 대표 그림을 눌러 영상으로 감).
 // image: 대표 그림(img 폴더, 비우면 그림 없이 나옴).
 // report: 오류 제보 주소(비우면 링크가 안 나옴).
 // files: 단추. url 이 비면 나오지 않습니다. plain: true 는 테두리만 있는 단추.
@@ -122,7 +123,8 @@ window.WIP = [
     summary: "에뮬레이터 없이 윈도우에서 바로 실행되는 PC판. 16:9 와이드 화면, 고해상도 그림, 실시간 3D 컷신, 새 구역과 추가 보스, 사역마 한국어 음성을 넣고 있습니다. 1.0 준비 중.",
     needs: "",
     howto: [],
-    files: [],
+    video: "https://www.youtube.com/watch?v=MxQmj_UAddQ",
+    files: [{ name: "▶ 소개 영상 보기", url: "https://www.youtube.com/watch?v=MxQmj_UAddQ" }],
     notes: []
   },
   {

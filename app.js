@@ -140,7 +140,15 @@
       var fig = el("div", "thumb");
       var im = el("img");
       im.src = p.image; im.alt = p.title + " 화면"; im.loading = "lazy";
-      fig.appendChild(im);
+      if (p.video) {
+        var va = link("", p.video, "thumb-link");
+        va.setAttribute("aria-label", p.title + " 소개 영상 보기");
+        va.appendChild(im);
+        va.appendChild(el("span", "play", "▶"));
+        fig.appendChild(va);
+      } else {
+        fig.appendChild(im);
+      }
       c.appendChild(fig);
       var body = el("div", "card-body");
       c.appendChild(body);
